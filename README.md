@@ -8,4 +8,4 @@ I now build practical AI workflows that reduce routine project management work, 
 - [Project Pulse](https://github.com/deepak-l-hub/Project-Pulse): flags project risks early and drafts weekly status reports (Google Sheets, Apps Script, Gemini API, Gmail)
 - [AI Change Request Agent](https://github.com/deepak-l-hub/AI-CR-Agent): checks IT change requests for completeness, classifies them and recommends approvers (Google Forms and Sheets, Make.com, Gemini API)
 
-I'm open to Project Manager and Project Management roles and can join immediately.
+I'm open to Project Management roles and can join immediately.
